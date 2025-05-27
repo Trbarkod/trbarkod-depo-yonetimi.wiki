@@ -21,5 +21,21 @@ TrBarkod WMS, modüler ve hızlı kurulum yapılabilecek şekilde tasarlanmışt
 - Üretim bildirimi ve sayım
 
 🔧 Teknik destek ekibimiz, canlı geçiş öncesinde tüm süreçleri birlikte test eder.
+# Bize Ulaşın
+
+TrBarkod hakkında daha fazla bilgi almak veya demo talep etmek için bizimle iletişime geçebilirsiniz:
+
+📍 **Adres:** İstanbul / Türkiye  
+📞 **Telefon:** +90 216 XXX XX XX  
+📧 **E-Posta:** info@trbarkod.com  
+🌐 **Web Sitesi:** [https://trbarkod.com](https://trbarkod.com)
+
+## 📌 İlgili Sayfalar
+- [Depo Yönetim Sistemi](https://trbarkod.com/cozumler/depo-yonetim-sistemi)
+- [Üretim Takip Sistemi](https://trbarkod.com/cozumler/uretimi-takip-sistemi)
+- [ERP Entegrasyonları](https://trbarkod.com/entegrasyonlar)
+
+💬 Demo talebi, teklif veya teknik destek için bizimle iletişime geçebilirsiniz.
+
 ![5](https://github.com/user-attachments/assets/7b3e5be4-b809-4f11-9805-0a746d532664)
 
